@@ -1,6 +1,6 @@
 ### Hi, I'm Steve 👋
 
-Working to bring data science to public policy as co-lead of the data science team at [CPC Analytics](https://cpc-analytics.com/) in Berlin.
+I'm working to bring data science to public policy as co-lead of the data science team at [CPC Analytics](https://cpc-analytics.com/) in Berlin.
 
 📍 California ☀️ → Berlin 🌧️
 
